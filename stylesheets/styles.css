@@ -43,15 +43,17 @@ h1 {
   font: 600 32px/1.1 "Source Serif 4", Georgia, serif;
   color: var(--accent);
   white-space: nowrap;
+  text-align: center;
   margin: 22px 0 8px;
   letter-spacing: -0.2px;
 }
 
-.role { color: var(--muted); font-size: 15px; line-height: 1.45; margin: 0 0 20px; }
+.role { color: var(--muted); font-size: 15px; line-height: 1.45; margin: 0 0 20px; text-align: center; white-space: nowrap; }
 
 .contact { list-style: none; padding: 0; margin: 0; border-top: 2px solid var(--accent); }
 .contact li { border-bottom: 1px solid var(--line); padding: 9px 0; font-size: 15px; overflow-wrap: anywhere; }
 .contact span { display: block; color: var(--muted); font-size: 13px; }
+.contact span.dot { display: inline; margin: 0 6px; font-size: 15px; }
 
 /* Links */
 a { color: var(--accent); text-decoration: none; }
@@ -90,6 +92,7 @@ footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
   aside { position: static; }
   aside img { width: 180px; height: 180px; }
   h1 { font-size: 30px; white-space: normal; }
+  .role { white-space: normal; }
 }
 
 @media print {
