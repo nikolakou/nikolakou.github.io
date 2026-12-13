@@ -1,0 +1,5 @@
+# Private / local-only files: never publish
+CV_Master-2/
+.DS_Store
+IMG_7745.png
+Deprecated/
